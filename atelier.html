@@ -258,7 +258,7 @@ html body .ar,html body .ar *,html body [lang=ar],html body [lang=ar] *,html bod
 <section class="box"><h2>4. L’objection la plus forte</h2><p class="note">Qu’opposerait à votre lecture un défenseur de la fatwā ? Que répond le texte ?</p><textarea data-f="objection" rows="4" aria-label="Objection la plus forte"></textarea></section>
 <section class="box"><h2>5. Synthèse</h2><label for="dit">Dit — ce que les versets énoncent</label><textarea id="dit" data-f="dit" rows="3"></textarea><label for="nd">Non-dit — ce que le texte ne précise pas</label><textarea id="nd" data-f="nondit" rows="3"></textarea><label for="inf">Inférence — ce que vous en déduisez</label><textarea id="inf" data-f="inf" rows="3"></textarea><label for="cc">Votre conclusion</label><textarea id="cc" data-f="concl" rows="4"></textarea></section>
 <section class="box"><h2>6. Votre fiche</h2><p id="bilan"></p><div class="row"><button type="button" class="pri" id="pdf">⭳ Télécharger la fiche (PDF)</button><button type="button" id="txt">Télécharger en texte</button><button type="button" id="ask">Soumettre à l’Assistant →</button><button type="button" id="raz">Nouvelle enquête</button></div><p class="note" id="st" aria-live="polite"></p></section>
-<div id="print" style="position:absolute;left:-9999px;top:0;width:760px;background:#fff;color:#202728"></div><p class="note" style="text-align:center">Texte coranique et traduction : <a href="https://islamducoran.fr" target="_blank" rel="noopener">islamducoran.fr</a>. Version de travail.</p></div><script src="data/outils.js"></script><script>
+<div id="print" style="position:absolute;left:-9999px;top:0;width:760px;background:#fff;color:#202728"></div><p class="note" style="text-align:center">Texte coranique et traduction : <a href="https://islamducoran.fr" target="_blank" rel="noopener">islamducoran.fr</a>.</p></div><script src="data/outils.js"></script><script>
 (function(){
 var E=CVH.esc,d=CVH.get(),box=document.getElementById('claims'),ST={c:'Concorde',x:'Contredit',t:'À trancher'},COL={c:'#2f6b4f',x:'#9c3b2e',t:'#8F6432','':'#999'};
 document.querySelectorAll('[data-f]').forEach(function(f){ f.value=d[f.dataset.f]||''; f.addEventListener('input',function(){d[f.dataset.f]=f.value; CVH.save();}); });
@@ -316,7 +316,7 @@ function texte(){ return blocks().then(function(B){ return B.map(function(b){ if
 document.getElementById('txt').onclick=function(){ texte().then(function(t){return CVH.saveFile('Coran_vs_Fatwa_Mon_enquete.md',new Blob([t],{type:'text/markdown'}));}).catch(function(){status('Enregistrement annulé.');}); };
 document.getElementById('ask').onclick=function(){ try{sessionStorage.setItem('cvh.ask','1');}catch(e){} location.href='assistant.html#enquete'; };
 draw();
-})();</script><div class="wrap"><p><small>Version de travail · traductions d’islamducoran.fr</small></p></div><script>(()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)');
+})();</script><div class="wrap"><p><small>Traductions des āyāt : islamducoran.fr</small></p></div><script>(()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)');
 const bands=[...document.querySelectorAll('.tk')];
 function lay(){bands.forEach(t=>{t.querySelectorAll('.tk-run').forEach(r=>{const one=r.firstElementChild;while(r.children.length>1)r.lastChild.remove();});
  t.classList.toggle('go',!calm.matches);if(calm.matches)return;

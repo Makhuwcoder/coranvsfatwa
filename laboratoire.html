@@ -253,7 +253,7 @@ html body .ar,html body .ar *,html body [lang=ar],html body [lang=ar] *,html bod
 <div class="row"><select id="m1" aria-label="Lettre 1"></select><select id="m2" aria-label="Lettre 2"></select><select id="m3" aria-label="Lettre 3"></select></div><p class="note">Ou choisissez une racine lettre après lettre.</p></form>
 <div id="out" aria-live="polite"></div>
 <div class="box note"><p><b>À lire avant de conclure.</b> Une racine délimite un champ sémantique ; elle ne détermine pas à elle seule le sens d’un mot dans un contexte donné. La recherche par mots français porte sur la traduction d’islamducoran.fr, qui groupe parfois plusieurs versets consécutifs. Elle ne trouve que les mots employés par cette traduction : une absence de résultat n’est pas un silence du Coran.</p>
-<p>Texte arabe et analyse morphologique : <em>Quranic Arabic Corpus</em> v0.4 (Kais Dukes, Université de Leeds), version corrigée de mustafa0x/quran-morphology. Traduction : islamducoran.fr.</p></div><div class="dos"><a href="atelier.html">Mon enquête · <b data-dossier>0</b> verset(s) →</a></div><p class="note" style="text-align:center">Texte coranique et traduction : <a href="https://islamducoran.fr" target="_blank" rel="noopener">islamducoran.fr</a>. Version de travail.</p></div><script src="data/outils.js"></script><script>
+<p>Texte arabe et analyse morphologique : <em>Quranic Arabic Corpus</em> v0.4 (Kais Dukes, Université de Leeds), version corrigée de mustafa0x/quran-morphology. Traduction : islamducoran.fr.</p></div><div class="dos"><a href="atelier.html">Mon enquête · <b data-dossier>0</b> verset(s) →</a></div><p class="note" style="text-align:center">Texte coranique et traduction : <a href="https://islamducoran.fr" target="_blank" rel="noopener">islamducoran.fr</a>.</p></div><script src="data/outils.js"></script><script>
 (function(){
 var out=document.getElementById('out'),q=document.getElementById('q'),E=CVH.esc,occ,forms,idx;
 var sel=[1,2,3].map(function(i){return document.getElementById('m'+i);});
@@ -293,7 +293,7 @@ function fill(){ var c=sel.map(function(s){return s.value;}); ready().then(funct
   sel.forEach(function(s,i){ var seen={}; R.forEach(function(r){ for(var j=0;j<i;j++){ if(r[j]!==c[j]) return; } if(i===0||c[i-1]) if(r[i]) seen[r[i]]=1; }); var o=Object.keys(seen).sort(); if(c[i]&&!seen[c[i]]) c[i]=''; s.innerHTML='<option value="">Lettre '+(i+1)+'</option>'+o.map(function(l){return '<option'+(l===c[i]?' selected':'')+'>'+E(l)+'</option>';}).join(''); }); }); }
 sel.forEach(function(s,i){ s.onchange=function(){ for(var j=i+1;j<3;j++) sel[j].value=''; fill(); if(i===2&&s.value) location.hash='#q='+encodeURIComponent(sel.map(function(x){return x.value;}).join(' ')); }; });
 fill(); run();
-})();</script><div class="wrap"><p><small>Version de travail · traductions d’islamducoran.fr</small></p></div><script>(()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)');
+})();</script><div class="wrap"><p><small>Traductions des āyāt : islamducoran.fr</small></p></div><script>(()=>{const calm=matchMedia('(prefers-reduced-motion: reduce)');
 const bands=[...document.querySelectorAll('.tk')];
 function lay(){bands.forEach(t=>{t.querySelectorAll('.tk-run').forEach(r=>{const one=r.firstElementChild;while(r.children.length>1)r.lastChild.remove();});
  t.classList.toggle('go',!calm.matches);if(calm.matches)return;
